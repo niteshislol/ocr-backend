@@ -1,0 +1,8 @@
+easyocr
+numpy
+Pillow
+pdf2image
+streamlit
+streamlit-option-menu
+flask
+flask-cors
